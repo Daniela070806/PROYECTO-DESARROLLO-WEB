@@ -74,7 +74,7 @@ git remote -v
 git remote show origin
 ```
 
-- Ver en GitHub: abrir https://github.com/sarangoricardo093-del/proyectointegrador.git
+- Ver en GitHub: abrir https://github.com/Daniela070806/PROYECTO-DESARROLLO-WEB.git
 
 ## Registro de la operación
 
