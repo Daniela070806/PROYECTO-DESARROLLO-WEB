@@ -1,4 +1,4 @@
-# Informe de subida del repositorio
+# Daniela Pinto
 
 Fecha: 4 de febrero de 2026
 
@@ -81,8 +81,3 @@ git remote show origin
 Operación completada: commit inicial creado y `push` ejecutado; la rama `main` está rastreando
 `origin/main` y aparece como "up to date".
 
----
-
-Si desea, puedo: (a) crear o mejorar un `README.md` en la raíz con instrucciones de ejecución, (b)
-configurar `.gitattributes` y `.gitignore`, o (c) guiarle paso a paso para agregar autenticación
-SSH o `gh` en su equipo. Indique la opción pref.

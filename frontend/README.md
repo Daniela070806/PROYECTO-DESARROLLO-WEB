@@ -1,70 +1,165 @@
-# Getting Started with Create React App
+# EcoChallenge – Plataforma Gamificada de Retos Ecológicos
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+EcoChallenge es una aplicación web educativa diseñada para fomentar la conciencia ambiental en estudiantes mediante el uso de **gamificación**. La plataforma permite a los usuarios participar en retos ecológicos, ganar puntos, subir de nivel y competir en rankings, promoviendo hábitos sostenibles de forma interactiva y motivadora.
 
-## Available Scripts
+El sistema cuenta con supervisión administrativa para garantizar la validez de los retos y evidencias, asegurando un aprendizaje significativo y transparente.
 
-In the project directory, you can run:
+---
+
+## Tecnologías Aplicadas
+
+El proyecto fue desarrollado con una arquitectura moderna cliente–servidor:
+
+### Frontend
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Axios
+- Context API
+
+### Backend
+- Node.js
+- Express
+- MongoDB
+- Mongoose
+- JSON Web Tokens (JWT)
+- Multer (subida de archivos)
+
+---
+
+## Estructura del Proyecto
+
+- `index.html`: Punto de entrada de la aplicación.
+- `src/main.tsx`: Renderizado principal de React.
+- `src/App.tsx`: Estructura general de la aplicación.
+- `src/context/`: Manejo de estado global (autenticación y usuario).
+- `src/backend/server.js`: Servidor Express y API REST.
+- `src/models/`: Modelos de base de datos.
+- `src/routes/`: Rutas del backend.
+- `src/styles/`: Estilos con Tailwind CSS.
+
+---
+
+## Funcionalidades Principales
+
+- Registro e inicio de sesión de usuarios.
+- Participación en retos ecológicos.
+- Sistema de puntos y niveles automáticos.
+- Ranking global de usuarios.
+- Logros e insignias desbloqueables.
+- Misiones compuestas por múltiples retos.
+- Subida de evidencias por parte de los usuarios.
+- Panel de supervisor para aprobar retos y evidencias.
+- Perfil de usuario con estadísticas y progreso.
+
+---
+
+## Roles del Sistema
+
+- **Usuario no registrado:** Visualiza información general.
+- **Estudiante / Docente:**  
+  - Participa en retos  
+  - Propone nuevos retos (pendientes de aprobación)
+- **Supervisor:**  
+  - Rol administrativo  
+  - Aprueba o rechaza retos y evidencias  
+  - Gestiona misiones y control del sistema
+
+---
+
+## Instalación y Ejecución
+
+Sigue estos pasos para ejecutar el proyecto en un entorno local:
+
+1. **Instalar dependencias**
+   ```bash
+   npm install
+
+## INICIALIZAR EL SERVIDOR BACKEND
+cd src/backend
+node server.js
+
+## INICIALIZAR FRONTEND
+npm run dev
+
+## Objetivo del Proyecto
+Promover la educación ambiental mediante el uso de tecnologías web modernas y gamificación, incentivando la participación activa de los estudiantes y el desarrollo de hábitos sostenibles.
+
+# Primeros pasos con Create React App
+
+Este proyecto fue creado utilizando [Create React App](https://github.com/facebook/create-react-app).
+
+## Scripts disponibles
+
+En el directorio del proyecto, puedes ejecutar:
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Ejecuta la aplicación en modo desarrollo.  
+Abre [http://localhost:3000](http://localhost:3000) para verla en tu navegador.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+La página se recargará automáticamente cuando realices cambios.  
+También podrás ver errores de lint en la consola.
+
+---
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Inicia el ejecutor de pruebas en modo interactivo (watch mode).  
+Consulta la sección sobre [ejecución de pruebas](https://facebook.github.io/create-react-app/docs/running-tests) para más información.
+
+---
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Construye la aplicación para producción en la carpeta `build`.  
+React se empaqueta en modo producción y el build se optimiza para obtener el mejor rendimiento.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+El build es minificado y los nombres de los archivos incluyen hashes.  
+¡Tu aplicación estará lista para ser desplegada!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Consulta la sección sobre [despliegue](https://facebook.github.io/create-react-app/docs/deployment) para más información.
+
+---
 
 ### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+⚠️ **Nota: esta es una operación irreversible. Una vez que ejecutes `eject`, no podrás volver atrás.**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Si no estás satisfecho con las configuraciones del build, puedes ejecutar `eject` en cualquier momento.  
+Este comando copiará todas las configuraciones y dependencias (webpack, Babel, ESLint, etc.) dentro del proyecto, dándote control total.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+No es obligatorio usar `eject`.  
+El conjunto de funcionalidades predeterminadas es adecuado para proyectos pequeños y medianos.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+### División de código (Code Splitting)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Esta sección se ha movido aquí:  
+https://facebook.github.io/create-react-app/docs/code-splitting
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Análisis del tamaño del bundle
 
-### Code Splitting
+Esta sección se ha movido aquí:  
+https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Crear una Progressive Web App (PWA)
 
-### Analyzing the Bundle Size
+Esta sección se ha movido aquí:  
+https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Configuración avanzada
 
-### Making a Progressive Web App
+Esta sección se ha movido aquí:  
+https://facebook.github.io/create-react-app/docs/advanced-configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Despliegue
 
-### Advanced Configuration
+Esta sección se ha movido aquí:  
+https://facebook.github.io/create-react-app/docs/deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### `npm run build` falla al minificar
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Esta sección se ha movido aquí:  
+https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
